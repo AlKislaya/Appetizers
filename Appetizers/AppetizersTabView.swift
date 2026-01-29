@@ -26,7 +26,7 @@ struct AppetizersTabView: View {
                      Text("Order")
                  }
         }
-        .tint(Color("brandPrimaryGreen"))
+        .tint(.brandPrimaryGreen)
     }
 }
 
