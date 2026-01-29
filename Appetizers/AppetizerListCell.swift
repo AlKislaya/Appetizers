@@ -11,7 +11,7 @@ struct AppetizerListCell: View {
     let appetizer: Appetizer
     var body: some View {
         HStack(spacing: 20) {
-            Image(appetizer.imageURL)
+            Image(validateImageUrl(for: appetizer.imageURL))
                 .resizable()
                 .aspectRatio(contentMode: .fit)
                 .frame(height: 90)
@@ -26,6 +26,10 @@ struct AppetizerListCell: View {
                     .fontWeight(.semibold)
             }
         }
+    }
+    
+    func validateImageUrl(for url: String) -> String {
+        return UIImage(named: url) != nil ? url : "food-placeholder"
     }
 }
 

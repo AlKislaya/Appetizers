@@ -59,7 +59,7 @@ struct MockData {
                                             name: "Appetizer Three",
                                             description: "This is the description for my appetizer. It's yummy.",
                                             price: 2.99,
-                                            imageURL: "asian-flank-steak",
+                                            imageURL: "",
                                             calories: 99,
                                             protein: 99,
                                             carbs: 99)
